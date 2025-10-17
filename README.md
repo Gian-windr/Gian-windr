@@ -2,10 +2,10 @@
 
 ### Que sueño colega, tiren paro
 
- ---------------------------------------------------------
-| Estudiante de Ingeniería de Sistemas | UPAO - VI ciclo |
- ---------------------------------------------------------
 
+| Autor             | Cargo      |
+|-------------------|------------|
+| **Estudiante de Ingeniería de Sistemas**  | **UPAO - VI ciclo** |
 
 <!--
 **Gian-windr/Gian-windr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
