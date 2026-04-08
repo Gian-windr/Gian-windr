@@ -1,11 +1,12 @@
 # Hola
 
-### Que sueño colega, tiren paro
+### Que sueño colega, tirense un pedazo de pan
 
 
 | Autor             | Cargo      |
 |-------------------|------------|
-| **Estudiante de Ingeniería de Sistemas**  | **UPAO - VI ciclo** |
+| **Estudiante de Ingeniería de Sistemas**  | **UPAO - VII ciclo** |
+
 
 <!--
 **Gian-windr/Gian-windr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
