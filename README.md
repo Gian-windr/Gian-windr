@@ -3,9 +3,9 @@
 ### Que sueño colega, tirense un pedazo de pan
 
 
-| Autor             | Cargo      |
-|-------------------|------------|
-| **Estudiante de Ingeniería de Sistemas**  | **UPAO - VII ciclo** |
+| Carrera | Autor             | Cargo      |
+|----|-------------------|------------|
+| **Ingeniería de Computación y Sistemas** | Gian Campos | **UPAO - VII ciclo** |
 
 
 <!--
