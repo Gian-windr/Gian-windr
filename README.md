@@ -5,9 +5,9 @@
 
 | Carrera | Autor             | Cargo      |
 |----|-------------------|------------|
-| **Ingeniería de Computación y Sistemas** | Gian Campos | **UPAO - VII ciclo** |
+| **Ingeniería de Computación y Sistemas** | Gianfranco Campos | **UPAO - VIII ciclo** |
 
-
+ 
 <!--
 **Gian-windr/Gian-windr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
